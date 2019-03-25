@@ -23,6 +23,16 @@ Gaussian Process (GP) := collection of stochastic variables indexed by time or s
 
 Gradient := a vector providing the direction of maximum rate of change.
 
+Ground truth := Ground truth is information provided by direct observation (empirical evidence) in contrast to information provided by inference.
+
+Empirical evidence is information acquired by observation or by experimentation in order to verify the truth (accurate to reality) or to falsity (inaccurate to reality).  
+
+In machine learning ground truth is defined as the accuracy of the training set's classification for supervised learning techniques. In standard statistics the ground truth is used to prove or disprove research hypotheses. "Ground truthing" refers to the process of collecting the proper objective (provable) data for this test.
+
+Note: In medical informatics ground truth is called gold standard, which is a benchmark that is the best available under reproducible (!) conditions.
+
+Personal Remark: In today's tensor-flow mentality students just fill large data sets in and they will always get a result, but often it is not argued whether and to what extent the results are reliable, reproducible, hence trustworthy. 
+
 Interactive Machine Learning (iML) := machine learning algorithms which can interact with – partly human – agents and can optimize its learning behaviour trough this interaction. Holzinger, A. 2016. Interactive Machine Learning for Health Informatics: When do we need the human-in-the-loop? Brain Informatics (BRIN), 3, (2), 119-131.
 
 Inverse Probability:= an older term for the probability distribution of an unobserved variable, and was described by De Morgan 1837, in reference to Laplace’s (1774) method of probability.
