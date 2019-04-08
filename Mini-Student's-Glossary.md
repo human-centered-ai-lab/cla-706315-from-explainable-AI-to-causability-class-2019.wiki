@@ -23,6 +23,10 @@ Gaussian Process (GP) := collection of stochastic variables indexed by time or s
 
 Gradient := a vector providing the direction of maximum rate of change.
 
+Gradient explanation := for an input x is Egrad(x) =  . The gradient quantifies how
+much a change in each input-dimension would change the predictions S(x) within a small neighborhood
+around the input.
+
 Ground truth := Ground truth is information provided by direct observation (empirical evidence) in contrast to information provided by inference.
 
 Empirical evidence is information acquired by observation or by experimentation in order to verify the truth (accurate to reality) or to falsity (inaccurate to reality).  
