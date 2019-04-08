@@ -23,7 +23,11 @@ Gaussian Process (GP) := collection of stochastic variables indexed by time or s
 
 Gradient := a vector providing the direction of maximum rate of change.
 
-Gradient explanation := for an input x is Egrad(x) =  . The gradient quantifies how
+Gradient explanation := for an input x is Egrad(x) = 
+\begin{equation}
+\frac{\partial h_k({x}) }{\partial {x}_{a,b}}
+\end{equation}
+The gradient quantifies how
 much a change in each input-dimension would change the predictions S(x) within a small neighborhood
 around the input.
 
