@@ -5,6 +5,8 @@ Mini Student’s Glossary:
 
 Ante-hoc Explainability (AHE) := such models are interpretable by design, e.g. glass-box approaches; typical examples include linear regression, decision trees/lists, random forests, Naive Bayes and fuzzy inference systems; or GAMs, Stochastic AOGs, and deep symbolic networks; they have a long tradition and can be designed from expert knowledge or from data and are useful as framework for the interaction between human knowledge and hidden knowledge in the data.
 
+argmax = argumentum maximi (or min = minimi) which delivers the local points of a function where the function values are a maximum ([(numpy.argmax)](https://docs.scipy.org/doc/numpy/reference/generated/numpy.argmax.html)).
+
 BETA := Black Box Explanation through Transparent Approximation, developed by Lakkarju, Bach & Leskovec (2016) it learns two-level decision sets, where each rule explains the model behaviour.
 
 Causability := the property concerning human intelligence (similarly to usability), whilst explainability is the property of an algorithm concerning artificial intelligence.
