@@ -9,7 +9,7 @@ argmax = argumentum maximi (or min = minimi) which delivers the local points of 
 
 BETA := Black Box Explanation through Transparent Approximation, developed by Lakkarju, Bach & Leskovec (2016) it learns two-level decision sets, where each rule explains the model behaviour.
 
-Causability := the property concerning human intelligence (similarly to usability), whilst explainability is the property of an algorithm concerning artificial intelligence.
+Causability := the property concerning human intelligence (similarly to usability), whilst explainability is the property of an algorithm concerning artificial intelligence (see the paper here: [https://onlinelibrary.wiley.com/doi/full/10.1002/widm.1312](https://onlinelibrary.wiley.com/doi/full/10.1002/widm.1312))
 
 Decomposition := process of resolving relationships into the consituent components (hopefully representing the relevant interest). Highly theoretical, because in real-world this is hard due to the complexity (e.g. noise) and untraceable imponderabilities on our observations.
 
@@ -33,6 +33,20 @@ The gradient quantifies how
 much a change in each input-dimension would change the predictions S(x) within a small neighborhood
 around the input.
 
+The vector derivative of a scalar field f {\displaystyle f} f is called the gradient, and it can be represented as:
+
+    grad ⁡ f = ∂ f ∂ x e → x + ∂ f ∂ y e → y + ∂ f ∂ z e → z = ∇ f {\displaystyle \operatorname {grad} f={\partial f \over \partial x}{\vec {e}}_{x}+{\partial f \over \partial y}{\vec {e}}_{y}+{\partial f \over \partial z}{\vec {e}}_{z}=\nabla f} \operatorname {grad}f={\partial f \over \partial x}{\vec e}_{x}+{\partial f \over \partial y}{\vec e}_{y}+{\partial f \over \partial z}{\vec e}_{z}=\nabla f
+
+It always points in the direction of greatest increase of f {\displaystyle f} f, and it has a magnitude equal to the maximum rate of increase at the point—just like a standard derivative. In particular, if a hill is defined as a height function over a plane h ( x , y ) {\displaystyle h(x,y)} h(x,y), the gradient at a given location will be a vector in the xy-plane (visualizable as an arrow on a map) pointing along the steepest direction. The magnitude of the gradient is the value of this steepest slope.
+
+In particular, this notation is powerful because the gradient product rule looks very similar to the 1d-derivative case:
+
+    ∇ ( f g ) = f ∇ g + g ∇ f {\displaystyle \nabla (fg)=f\nabla g+g\nabla f} \nabla(f g) = f \nabla g + g \nabla f
+
+However, the rules for dot products do not turn out to be simple, as illustrated by:
+
+    ∇ ( u → ⋅ v → ) = ( u → ⋅ ∇ ) v → + ( v → ⋅ ∇ ) u → + u → × ( ∇ × v → ) + v → × ( ∇ × u → ) {\displaystyle \nabla ({\vec {u}}\cdot {\vec {v}})=({\vec {u}}\cdot \nabla ){\vec {v}}+({\vec {v}}\cdot \nabla ){\vec {u}}+{\vec {u}}\times (\nabla \times {\vec {v}})+{\vec {v}}\times (\nabla \times {\vec {u}})} \nabla (\vec u \cdot \vec v) = (\vec u \cdot \nabla) \vec v + (\vec v \cdot \nabla) \vec u + \vec u \times (\nabla \times \vec v) + \vec v \times (\nabla \times \vec u)
+
 Ground truth := Ground truth is information provided by direct observation (empirical evidence) in contrast to information provided by inference.
 
 Empirical evidence is information acquired by observation or by experimentation in order to verify the truth (accurate to reality) or to falsity (inaccurate to reality).  
@@ -54,6 +68,8 @@ Kernel trick := transforming data into another dimension that has a clear dividi
 L2-norm := a vector norm. It produces non-sparse coefficients. Sparsity refers to that only very few entries in a matrix (or vector) is non-zero. L1-norm has the property of producing many coefficients with zero values or very small values with few large coefficients. 
 
 Logits Layer := the final layer in a neural network, which will return the raw values for predictions. 
+
+Partial derivative o:= the derivative with respect to one vaiable and the others kept constant (as opposed to the total derivative, in which all variables are allowed to vary). 
 
 Post-hoc Explainability (PHE) := such models are designed for interpreting black-box models and provide local explanations for a specific decision and re-enact on request, typical examples include LIME, BETA, LRP, or Local Gradient Explanation Vectors, prediction decomposition or simply feature selection.
 
