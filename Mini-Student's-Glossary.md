@@ -33,20 +33,6 @@ The gradient quantifies how
 much a change in each input-dimension would change the predictions S(x) within a small neighborhood
 around the input.
 
-The vector derivative of a scalar field f {\displaystyle f} f is called the gradient, and it can be represented as:
-
-    grad ⁡ f = ∂ f ∂ x e → x + ∂ f ∂ y e → y + ∂ f ∂ z e → z = ∇ f {\displaystyle \operatorname {grad} f={\partial f \over \partial x}{\vec {e}}_{x}+{\partial f \over \partial y}{\vec {e}}_{y}+{\partial f \over \partial z}{\vec {e}}_{z}=\nabla f} \operatorname {grad}f={\partial f \over \partial x}{\vec e}_{x}+{\partial f \over \partial y}{\vec e}_{y}+{\partial f \over \partial z}{\vec e}_{z}=\nabla f
-
-It always points in the direction of greatest increase of f {\displaystyle f} f, and it has a magnitude equal to the maximum rate of increase at the point—just like a standard derivative. In particular, if a hill is defined as a height function over a plane h ( x , y ) {\displaystyle h(x,y)} h(x,y), the gradient at a given location will be a vector in the xy-plane (visualizable as an arrow on a map) pointing along the steepest direction. The magnitude of the gradient is the value of this steepest slope.
-
-In particular, this notation is powerful because the gradient product rule looks very similar to the 1d-derivative case:
-
-    ∇ ( f g ) = f ∇ g + g ∇ f {\displaystyle \nabla (fg)=f\nabla g+g\nabla f} \nabla(f g) = f \nabla g + g \nabla f
-
-However, the rules for dot products do not turn out to be simple, as illustrated by:
-
-    ∇ ( u → ⋅ v → ) = ( u → ⋅ ∇ ) v → + ( v → ⋅ ∇ ) u → + u → × ( ∇ × v → ) + v → × ( ∇ × u → ) {\displaystyle \nabla ({\vec {u}}\cdot {\vec {v}})=({\vec {u}}\cdot \nabla ){\vec {v}}+({\vec {v}}\cdot \nabla ){\vec {u}}+{\vec {u}}\times (\nabla \times {\vec {v}})+{\vec {v}}\times (\nabla \times {\vec {u}})} \nabla (\vec u \cdot \vec v) = (\vec u \cdot \nabla) \vec v + (\vec v \cdot \nabla) \vec u + \vec u \times (\nabla \times \vec v) + \vec v \times (\nabla \times \vec u)
-
 Ground truth := Ground truth is information provided by direct observation (empirical evidence) in contrast to information provided by inference.
 
 Empirical evidence is information acquired by observation or by experimentation in order to verify the truth (accurate to reality) or to falsity (inaccurate to reality).  
