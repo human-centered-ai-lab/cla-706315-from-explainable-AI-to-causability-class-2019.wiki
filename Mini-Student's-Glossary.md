@@ -3,7 +3,7 @@ Welcome to the cla-from-explainable-AI-to-causability-class-2019 wiki!
 
 Mini Student’s Glossary:
 
-Ante-hoc Explainability (AHE) := such models are interpretable by design, e.g. glass-box approaches; typical examples include linear regression, decision trees/lists, random forests, Naive Bayes and fuzzy inference systems; or GAMs, Stochastic AOGs, and deep symbolic networks; they have a long tradition and can be designed from expert knowledge or from data and are useful as framework for the interaction between human knowledge and hidden knowledge in the data.
+Ante-hoc Explainability (AHE) := such models are interpretable by design, e.g. glass-box approaches; typical examples include linear regression, decision trees/lists, random forests, Naive Bayes and fuzzy inference systems; Generalized Additive Models (GAM), Stochastic And-Or-graphs (AOG), and deep symbolic networks (symbolic here means with the capacity of performing causal deduction and generalization); they have a long tradition and can be designed from expert knowledge or from data and are useful as frameworks for the interaction between human knowledge and hidden knowledge in the data.
 
 argmax = argumentum maximi (or min = minimi) which delivers the local points of a function where the function values are a maximum ([(numpy.argmax)](https://docs.scipy.org/doc/numpy/reference/generated/numpy.argmax.html)).
 
