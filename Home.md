@@ -8,6 +8,8 @@ What is a good explanation?
 What is explainable by a machine? What is understandable by a human?
 
 Human-AI interaction as a mapping of machine explanations with human understanding.
+Mapping machine descriptions to human descriptions need a ground truth.
+Example: 
 
 sense-making
 
