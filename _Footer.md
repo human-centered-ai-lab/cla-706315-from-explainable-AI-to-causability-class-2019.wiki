@@ -1,0 +1,1 @@
+https://human-centered.ai/wordpress/wp-content/uploads/2019/05/hcai_logo_web.png
